@@ -1,0 +1,289 @@
+.nav-ul {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+	margin: 0px;
+}
+.nav-ul li {
+	padding: 10px 12px;
+	font-size: 18px;
+}
+.cross-outline {
+	outline: none;
+	border: none;
+	background-color: inherit;
+	cursor: pointer;
+}
+.nav-ul li a {
+	color: black;
+}
+.isdfosd {
+	background-color: inherit;
+	border: none;
+}
+.nav-button {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	cursor: pointer;
+}
+.Search-Main {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	padding: 20px 50px 50px 50px;
+	background-color: white;
+	box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.159);
+	transform: translateY(-200px);
+	opacity: 0;
+	visibility: hidden;
+	transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out,
+		visibility 0s 0.5s;
+}
+
+/* ✅ Fixes Blinking Issue */
+.active-search {
+	z-index: 1;
+	transform: translateY(0); /* Move to visible position */
+	opacity: 1; /* Make it fully visible */
+	visibility: visible;
+	transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+}
+
+.cross-icons {
+	display: flex;
+	justify-content: flex-end;
+	padding-block: 0px 20px;
+}
+.Search-input {
+	display: flex;
+	justify-content: space-between;
+}
+.Search-input > input {
+	width: calc(100% - 150px);
+	height: 60px;
+	border-radius: 5px;
+	font-size: 18px;
+	padding: 0px 10px;
+	outline: none;
+	box-shadow: 10px -10px -10px 10px 10px rgba(0, 0, 0, 0.159);
+}
+.search-btn {
+	width: 140px;
+	background-color: #000;
+	color: #fff;
+	border-radius: 5px;
+	font-size: 18px;
+	cursor: pointer;
+	height: 60px;
+}
+.cross-icon {
+	cursor: pointer;
+}
+
+/* ✅ Navbar Base Styles */
+.main-navbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: #fff;
+	padding: 0px 50px;
+	box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+	position: fixed;
+	width: 100%;
+	top: 0;
+	left: 0;
+	z-index: 1000;
+	height: 100px;
+}
+
+/* ✅ Left Sidebar (Cart) */
+.cart-sidebar {
+	z-index: 111;
+	position: fixed;
+	top: 0;
+	right: 0px;
+	width: 300px;
+	height: 100%;
+	background: #fff;
+	box-shadow: 2px 0px 6px rgba(0, 0, 0, 0.2);
+	padding: 20px;
+	transition: right 0.4s ease-in-out;
+}
+.sadklsdafP,
+.btndivesdaf {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.btndivesdaf > button {
+	margin-top: 10px;
+	display: flex;
+	padding: 6px 30px;
+	align-items: flex-start;
+	background-color: inherit;
+	gap: 10px;
+	border-radius: 50px;
+	border: 1px solid #000;
+}
+.btndivesdaf > button a {
+	color: black;
+}
+.sadklsdafP > p {
+	color: var(--Primary, #b88e2f);
+	font-family: Poppins;
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 600;
+	line-height: normal;
+}
+.sadklsdafP > h6 {
+	color: #000;
+	font-family: Poppins;
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+}
+.cart-active {
+	right: -300px;
+}
+
+/* ✅ Right Sidebar (Menu) */
+.nav-sidebar {
+	z-index: 111;
+	position: fixed;
+	top: 0;
+	left: 0px;
+	width: 300px;
+	height: 100%;
+	background: #fff;
+	box-shadow: -2px 0px 6px rgba(0, 0, 0, 0.2);
+	padding: 20px;
+	transition: left 0.4s ease-in-out;
+}
+
+.menu-active {
+	left: -300px;
+}
+
+/* ✅ Navigation Buttons */
+.nav-button {
+	display: flex;
+	gap: 15px;
+	cursor: pointer;
+}
+.iconmenu {
+	display: none;
+}
+.coutreltive {
+	position: relative;
+}
+
+.coutreltive > div {
+	position: absolute;
+	font-size: 10px;
+	width: 15px;
+	height: 15px;
+	border-radius: 50%;
+	background-color: red;
+	right: 0px;
+	top: -5px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: white;
+}
+.shopcart-main {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.shopcart-main > h2 {
+	padding: 20px 0px;
+	color: #000;
+	font-family: Poppins;
+	font-size: 24px;
+	font-style: normal;
+	font-weight: 600;
+	line-height: normal;
+}
+.lin {
+	width: 80%;
+	height: 1px;
+	background: #d9d9d9;
+}
+.cart-image {
+	width: 80px;
+	height: 80px;
+	flex-shrink: 0;
+}
+.image-icon-content {
+	margin-block: 10px;
+}
+
+.msdf > h4 {
+	color: #000;
+	font-family: Poppins;
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+	margin-bottom: 10px;
+}
+.msdf > p {
+	color: #c0ae44;
+	font-family: Poppins;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: 500;
+	line-height: normal;
+}
+.forscolly {
+	height: 78vh; /* Fixed height */
+	overflow-y: auto; /* Enables vertical scrolling when content overflows */
+}
+
+.forscolly::-webkit-scrollbar {
+	width: 4px; /* Set scrollbar width */
+}
+
+.forscolly::-webkit-scrollbar-track {
+	background: var(--Font-Color1); /* Fix: Remove extra hyphens */
+	border-radius: 5px;
+}
+
+.forscolly::-webkit-scrollbar-thumb {
+	background: #888; /* Scrollbar color */
+	border-radius: 5px;
+}
+
+.forscolly::-webkit-scrollbar-thumb:hover {
+	background: #555; /* Darker on hover */
+}
+
+.image-icon-content,
+.image-content {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 10px;
+}
+/* ✅ Responsive Styles */
+@media screen and (max-width: 768px) {
+	.nav-logo > h2 {
+		display: none;
+		font-size: 18px;
+	}
+	.nav-logo > .iconmenu {
+		display: block;
+	}
+	.nav-ul {
+		display: none;
+	}
+
+	.nav-button {
+		gap: 10px;
+	}
+}

@@ -1,0 +1,89 @@
+.smdkflsd {
+	max-width: 600px;
+	width: 100%; /* Allow the container to take up full width until 600px */
+	height: fit-content;
+	margin: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 25px;
+}
+.sda234fasdfsafs {
+	height: 70px;
+	max-width: 600px;
+	width: 100%;
+	margin: auto;
+}
+.sda234fasdfsafs {
+	width: 100%;
+	height: 70px;
+	background-color: transparent;
+	border-radius: 10px;
+}
+.sda234fasdfsafs:hover {
+	background-color: #15495a;
+	color: white;
+}
+.sdmnfmsd {
+	color: white;
+	background-color: #15495a;
+}
+
+.remeavdfs > input {
+	width: 20px;
+	height: 20px;
+}
+.sdfsdfsdaf {
+	object-position: top !important;
+}
+.sdfasdf {
+	background-color: #15495a !important;
+	color: white;
+}
+
+.smdkflsd > h2 {
+	font-size: 36px;
+	font-weight: 600;
+}
+.smdkflsd > p {
+	font-size: 20px;
+	color: rgba(0, 0, 0, 0.516);
+}
+
+.sdafsd32 > button {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 70px;
+	background-color: inherit;
+	border-radius: 10px;
+}
+.ore {
+	text-align: center;
+}
+.musadf {
+	display: flex;
+	width: 100%;
+	flex-direction: column;
+}
+.musadf > label {
+	width: fit-content;
+	margin-inline: 25px;
+	padding: 0px 10px;
+	margin-bottom: -13px;
+	background-color: white;
+	z-index: 11;
+}
+.musadf > input {
+	height: 70px;
+	border: 1px solid black;
+	border-radius: 10px;
+	padding-inline: 20px;
+	width: 100%;
+}
+
+@media (max-width: 768px) {
+	.sdsdf1fsdf {
+		height: 50% !important;
+	}
+}

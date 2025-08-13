@@ -1,0 +1,52 @@
+.product-card {
+	position: relative;
+	overflow: hidden;
+}
+
+.card-overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.5);
+	color: white;
+	display: flex;
+	flex-direction: column;
+	justify-content: end;
+	padding: 1rem;
+	opacity: 0;
+	transition: opacity 0.3s ease-in-out;
+	z-index: 2;
+}
+
+.product-card:hover .card-overlay {
+	opacity: 1;
+}
+
+.product-img-wrapper {
+	width: 100%;
+	height: 250px; /* 👈 Make all images same height */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	background: #f8f9fa;
+}
+
+.product-img-wrapper img {
+	object-fit: cover; /* 👈 Keeps image proportions */
+	width: 100%;
+	height: 100%;
+}
+
+.card-text {
+	display: -webkit-box;
+	display: box; /* Add standard version */
+	-webkit-line-clamp: 2;
+	line-clamp: 2; /* Standard property */
+	-webkit-box-orient: vertical;
+	box-orient: vertical; /* Standard property */
+	overflow: hidden;
+	text-overflow: ellipsis;
+}

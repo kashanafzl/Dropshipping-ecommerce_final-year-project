@@ -1,0 +1,36 @@
+.related-products-container {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
+	gap: 20px;
+	padding: 50px 50px 50px 50px;
+}
+
+.related-products > h2 {
+	color: #000;
+	font-family: Poppins;
+	font-size: 36px;
+	font-style: normal;
+	font-weight: 500;
+	line-height: normal;
+	text-align: center;
+	padding: 50px 50px 0px 50px;
+}
+
+.mybsdf {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding-block: 10px 50px;
+	background-color: inherit;
+}
+
+.mybsdf > button {
+	background-color: inherit;
+	border-radius: 10px;
+	padding: 14px 30px;
+}
+.mybsdf > button:hover {
+	background-color: #000;
+	color: #fff;
+	transition: all 0.3s ease-in-out;
+}
